@@ -1,0 +1,37 @@
+.home-background {
+  background: url('../assets/home-bg1.png') no-repeat center center/cover;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+}
+
+.home-overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent dark overlay */
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-content {
+  text-align: center;
+  color: #fff;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.donation-image {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.image-caption {
+  margin-top: 10px;
+  color: #ff4e4e;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
