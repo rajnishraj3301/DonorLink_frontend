@@ -1,4 +1,9 @@
-const API_BASE_URL = "http://localhost:5002/api";
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
+
+// Add fallback for safety
+if (!API_BASE_URL) {
+  console.warn('VITE_API_BASE_URL is not defined');
+}
 
 export async function login(email, password) {
   console.log('API: login request', { email });
